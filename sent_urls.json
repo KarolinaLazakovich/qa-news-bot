@@ -1,10 +1,4 @@
 {
-  "https://developer.android.com/blog/posts/elevating-game-quality-foldables-large-screens-google-play": "2026-11-19T15:25:52.347092+00:00",
-  "https://developer.android.com/blog/posts/jetpack-compose-november-2026-release": "2026-11-19T15:25:52.347092+00:00",
-  "https://making.close.com/posts/faster-ci-with-orchestrated-pytest-workers/": "2026-11-19T15:25:52.347092+00:00",
-  "https://www.intigriti.com/researchers/blog/hacking-tools/hacking-with-ai-how-to-prevent-your-ai-from-going-rogue": "2026-11-19T15:25:52.347092+00:00",
-  "https://xakep.ru/2026/11/19/proxy-research/": "2026-11-19T15:25:52.347092+00:00",
-  "https://xakep.ru/2026/11/19/4everable2shell/": "2026-11-19T15:25:52.347092+00:00",
   "https://developer.android.com/blog/posts/android-developer-verification-2027": "2026-11-20T15:02:06.162526+00:00",
   "https://habr.com/ru/companies/lemana_tech/articles/1110390/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1110390": "2026-11-20T15:02:06.162526+00:00",
   "https://www.mabl.com/blog/agentic-sdlc": "2026-11-20T15:02:06.162526+00:00",
@@ -48,5 +42,12 @@
   "https://portswigger.net/research/hypertext-mischief-language": "2026-12-03T06:33:27.042489+00:00",
   "https://www.intigriti.com/blog/business-insights/what-artex-tells-us-about-ai-driven-attacks": "2026-12-03T06:33:27.042489+00:00",
   "https://xakep.ru/2026/12/02/cloud-one-hack/": "2026-12-03T06:33:27.042489+00:00",
-  "https://xakep.ru/2026/12/02/xerox-qr-codes/": "2026-12-03T06:33:27.042489+00:00"
+  "https://xakep.ru/2026/12/02/xerox-qr-codes/": "2026-12-03T06:33:27.042489+00:00",
+  "https://applitools.com/blog/design-to-code-testing-applitools-mcp-figma/": "2026-12-04T14:29:23.623994+00:00",
+  "https://applitools.com/blog/ai-generated-code-safe-to-ship-2027-testing-trends/": "2026-12-04T14:29:23.623994+00:00",
+  "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp": "2026-12-04T14:29:23.623994+00:00",
+  "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/": "2026-12-04T14:29:23.623994+00:00",
+  "https://bishopfox.com/blog/making-ics-findings-useful-to-defenders": "2026-12-04T14:29:23.623994+00:00",
+  "https://xakep.ru/2026/12/04/rare-werewolf/": "2026-12-04T14:29:23.623994+00:00",
+  "https://xakep.ru/2026/12/04/vantacore/": "2026-12-04T14:29:23.623994+00:00"
 }
