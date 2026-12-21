@@ -1,11 +1,4 @@
 {
-  "https://applitools.com/blog/design-to-code-testing-applitools-mcp-figma/": "2026-12-04T14:29:23.623994+00:00",
-  "https://applitools.com/blog/ai-generated-code-safe-to-ship-2027-testing-trends/": "2026-12-04T14:29:23.623994+00:00",
-  "https://developer.android.com/blog/posts/android-17-qpr-2-is-live-in-aosp": "2026-12-04T14:29:23.623994+00:00",
-  "https://www.datadoghq.com/blog/ai/agentic-property-based-testing-with-ephyra/": "2026-12-04T14:29:23.623994+00:00",
-  "https://bishopfox.com/blog/making-ics-findings-useful-to-defenders": "2026-12-04T14:29:23.623994+00:00",
-  "https://xakep.ru/2026/12/04/rare-werewolf/": "2026-12-04T14:29:23.623994+00:00",
-  "https://xakep.ru/2026/12/04/vantacore/": "2026-12-04T14:29:23.623994+00:00",
   "https://applitools.com/blog/2026-customer-success-year-in-reflection/": "2026-12-07T18:45:09.156657+00:00",
   "https://developer.android.com/blog/posts/porter-cut-anrs-memory-use-profiling-manager": "2026-12-07T18:45:09.156657+00:00",
   "https://developer.android.com/blog/posts/the-first-beta-of-android-18": "2026-12-07T18:45:09.156657+00:00",
@@ -54,5 +47,8 @@
   "https://www.mabl.com/blog/agentic-ai-testing-platform-evaluation-checklist": "2026-12-18T12:11:39.987565+00:00",
   "https://portswigger.net/research/response-header-injection": "2026-12-18T12:11:39.987565+00:00",
   "https://xakep.ru/2026/12/18/redis-hack/": "2026-12-18T12:11:39.987565+00:00",
-  "https://xakep.ru/2026/12/18/adminvps-attack/": "2026-12-18T12:11:39.987565+00:00"
+  "https://xakep.ru/2026/12/18/adminvps-attack/": "2026-12-18T12:11:39.987565+00:00",
+  "https://www.mabl.com/blog/software-factory-verification": "2026-12-21T14:33:37.440861+00:00",
+  "https://xakep.ru/2026/12/21/htb-enigma/": "2026-12-21T14:33:37.440861+00:00",
+  "https://xakep.ru/2026/12/21/dystopia-akira/": "2026-12-21T14:33:37.440861+00:00"
 }
