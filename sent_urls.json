@@ -1,12 +1,4 @@
 {
-  "https://developer.android.com/blog/posts/migrate-views-ui-to-jetpack-compose": "2026-12-09T20:11:51.580198+00:00",
-  "https://developer.android.com/blog/posts/opinionated-build-guidance-for-large-projects": "2026-12-09T20:11:51.580198+00:00",
-  "https://www.mabl.com/blog/qa-automation-testing-ai-generated-code": "2026-12-09T20:11:51.580198+00:00",
-  "https://habr.com/ru/companies/ssp-soft/articles/1115224/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1115224": "2026-12-09T20:11:51.580198+00:00",
-  "https://bishopfox.com/blog/arista-next-generation-firewall-17-5-0": "2026-12-09T20:11:51.580198+00:00",
-  "https://bishopfox.com/blog/another-look-at-arista-next-generation-firewall": "2026-12-09T20:11:51.580198+00:00",
-  "https://xakep.ru/2026/12/09/g-skill-site-malware/": "2026-12-09T20:11:51.580198+00:00",
-  "https://xakep.ru/2026/12/09/bitkey-data-leak/": "2026-12-09T20:11:51.580198+00:00",
   "https://developer.android.com/blog/posts/start-building-audio-experiences-for-intelligent-eyewear-today": "2026-12-10T22:08:46.820691+00:00",
   "https://xakep.ru/2026/12/10/claude-cryptanalysis/": "2026-12-10T22:08:46.820691+00:00",
   "https://xakep.ru/2026/12/10/opencode-crypto-theft/": "2026-12-10T22:08:46.820691+00:00",
@@ -46,5 +38,10 @@
   "https://habr.com/ru/companies/petrovich-tech/articles/1122186/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122186": "2026-12-23T13:18:42.651199+00:00",
   "https://portswigger.net/research/xss-golfing-with-ai": "2026-12-23T13:18:42.651199+00:00",
   "https://xakep.ru/2026/12/23/1password-side-channel/": "2026-12-23T13:18:42.651199+00:00",
-  "https://xakep.ru/2026/12/23/umbreon-trial/": "2026-12-23T13:18:42.651199+00:00"
+  "https://xakep.ru/2026/12/23/umbreon-trial/": "2026-12-23T13:18:42.651199+00:00",
+  "https://habr.com/ru/companies/yadro/articles/1122112/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1122112": "2026-12-24T13:28:10.955675+00:00",
+  "https://www.mabl.com/blog/what-a-good-day-looks-like-now": "2026-12-24T13:28:10.955675+00:00",
+  "https://bishopfox.com/blog/prompt-injection-systems-security-problem": "2026-12-24T13:28:10.955675+00:00",
+  "https://xakep.ru/2026/12/24/ivanti-itsm/": "2026-12-24T13:28:10.955675+00:00",
+  "https://xakep.ru/2026/12/24/rekoobe/": "2026-12-24T13:28:10.955675+00:00"
 }
