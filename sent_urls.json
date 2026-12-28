@@ -1,7 +1,4 @@
 {
-  "https://portswigger.net/research/dom-invader-v3": "2026-12-11T23:00:01.222712+00:00",
-  "https://xakep.ru/2026/12/11/xa-quarterly-ny/": "2026-12-11T23:00:01.222712+00:00",
-  "https://xakep.ru/2026/12/11/cve-2026-105519/": "2026-12-11T23:00:01.222712+00:00",
   "https://www.mabl.com/blog/what-is-a-knowledge-graph": "2026-12-15T00:55:16.394593+00:00",
   "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time": "2026-12-15T00:55:16.394593+00:00",
   "https://portswigger.net/research/pwned-as-intended": "2026-12-15T00:55:16.394593+00:00",
@@ -43,5 +40,8 @@
   "https://xakep.ru/2026/12/24/rekoobe/": "2026-12-24T13:28:10.955675+00:00",
   "https://xakep.ru/2026/12/25/cve-2026-145459/": "2026-12-25T13:17:02.082841+00:00",
   "https://xakep.ru/2026/12/25/prime-market/": "2026-12-25T13:17:02.082841+00:00",
-  "https://habr.com/ru/companies/abp2b/articles/1125148/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125148": "2026-12-25T13:17:02.082841+00:00"
+  "https://habr.com/ru/companies/abp2b/articles/1125148/?utm_source=habrahabr&utm_medium=rss&utm_campaign=1125148": "2026-12-25T13:17:02.082841+00:00",
+  "https://www.intigriti.com/researchers/blog/bug-bytes/intigriti-bug-bytes-243-december-2026": "2026-12-28T15:50:38.228729+00:00",
+  "https://xakep.ru/2026/12/28/kali-linux-2026-4/": "2026-12-28T15:50:38.228729+00:00",
+  "https://xakep.ru/2026/12/28/montage/": "2026-12-28T15:50:38.228729+00:00"
 }
