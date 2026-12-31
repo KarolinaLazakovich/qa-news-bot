@@ -1,16 +1,4 @@
 {
-  "https://developer.android.com/blog/posts/android-cli-skills-compose-previews-crashlytics-profiling": "2026-12-16T02:00:51.832141+00:00",
-  "https://developer.android.com/blog/posts/jetpack-compose-performance-skill-ai-agent": "2026-12-16T02:00:51.832141+00:00",
-  "https://xakep.ru/2026/12/15/cve-2026-147577/": "2026-12-16T02:00:51.832141+00:00",
-  "https://xakep.ru/2026/12/15/apexx-hack/": "2026-12-16T02:00:51.832141+00:00",
-  "https://xakep.ru/2026/12/16/north-korea-crypto-thefts/": "2026-12-16T16:50:28.548444+00:00",
-  "https://xakep.ru/2026/12/16/xakep-start-subscription/": "2026-12-16T16:50:28.548444+00:00",
-  "https://developer.android.com/blog/posts/notes-from-google-play-2026": "2026-12-17T12:36:24.053163+00:00",
-  "https://www.intigriti.com/blog/business-insights/what-the-crowdrecon-beta-taught-us": "2026-12-17T12:36:24.053163+00:00",
-  "https://bishopfox.com/blog/pruebas-de-seguridad-en-snowflake-metodología-detecciones-controles": "2026-12-17T12:36:24.053163+00:00",
-  "https://bishopfox.com/blog/snowflake-security-assessment-methodology-detections-controls": "2026-12-17T12:36:24.053163+00:00",
-  "https://xakep.ru/2026/12/17/leonardo-breach/": "2026-12-17T12:36:24.053163+00:00",
-  "https://xakep.ru/2026/12/17/uscybercom-attack/": "2026-12-17T12:36:24.053163+00:00",
   "https://developer.android.com/blog/posts/meet-the-developers-shaping-the-next-wave-of-android-xr-apps-2026": "2026-12-18T12:11:39.987565+00:00",
   "https://developer.android.com/blog/posts/time-based-garbage-collection-triggering": "2026-12-18T12:11:39.987565+00:00",
   "https://www.mabl.com/blog/agentic-ai-testing-platform-evaluation-checklist": "2026-12-18T12:11:39.987565+00:00",
@@ -40,5 +28,10 @@
   "https://xakep.ru/2026/12/28/montage/": "2026-12-28T15:50:38.228729+00:00",
   "https://www.mabl.com/blog/mabl-mcp-claude-code-cursor": "2026-12-29T14:44:01.590004+00:00",
   "https://xakep.ru/2026/12/29/mikrotik-defense-2/": "2026-12-29T14:44:01.590004+00:00",
-  "https://xakep.ru/2026/12/29/cve-2026-155101/": "2026-12-29T14:44:01.590004+00:00"
+  "https://xakep.ru/2026/12/29/cve-2026-155101/": "2026-12-29T14:44:01.590004+00:00",
+  "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era": "2026-12-31T14:03:45.586320+00:00",
+  "https://www.mabl.com/blog/permissions-framework-for-agentic-systems": "2026-12-31T14:03:45.586320+00:00",
+  "https://bishopfox.com/blog/why-ai-security-testing-needs-automation-human-attackers": "2026-12-31T14:03:45.586320+00:00",
+  "https://xakep.ru/2026/12/30/mynaportal-leak/": "2026-12-31T14:03:45.586320+00:00",
+  "https://xakep.ru/2026/12/30/quickfetch-attacks/": "2026-12-31T14:03:45.586320+00:00"
 }
